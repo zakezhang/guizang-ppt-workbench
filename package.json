@@ -1,0 +1,26 @@
+{
+  "name": "guizang-ppt-workbench",
+  "version": "0.1.0",
+  "description": "Swiss-style HTML slide workbench with local preview, in-browser copy editing, source-backed saves, and high-resolution PPTX export.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "guizang-ppt-build": "./src/build.mjs",
+    "guizang-ppt-serve": "./src/serve.mjs",
+    "guizang-ppt-export": "./src/export-pptx.mjs"
+  },
+  "scripts": {
+    "build": "node src/build.mjs examples/swiss-blue",
+    "serve": "node src/serve.mjs examples/swiss-blue --port=8767",
+    "export:pptx": "node src/export-pptx.mjs examples/swiss-blue --port=8767",
+    "check": "node --check src/build.mjs && node --check src/serve.mjs && node --check src/export-pptx.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0",
+    "pptxgenjs": "^3.12.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

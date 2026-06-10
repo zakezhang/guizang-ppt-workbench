@@ -1,0 +1,44 @@
+{
+  "title": "Swiss HTML Deck Demo",
+  "language": "en",
+  "theme": {
+    "accent": "#0033A0",
+    "paper": "#F7F7F2",
+    "ink": "#111111",
+    "muted": "#5F6368"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AI Agent Workflow",
+      "title": "When slides become fluid",
+      "subtitle": "A Swiss-style HTML deck that can be previewed, edited, saved, and exported.",
+      "meta": ["Guizang PPT Workbench", "HTML first", "PPTX ready"]
+    },
+    {
+      "type": "statement",
+      "kicker": "Product thesis",
+      "title": "Write once. Review live. Export cleanly.",
+      "body": "The browser becomes the creative surface. Source JSON remains the durable truth.",
+      "items": ["16:9 responsive frame", "In-place copy editing", "Source-backed saves", "High-resolution PPTX export"]
+    },
+    {
+      "type": "process",
+      "kicker": "Workflow",
+      "title": "From structured content to presentation output",
+      "steps": [
+        { "label": "Content", "detail": "Write slides as JSON." },
+        { "label": "HTML", "detail": "Generate a single preview file." },
+        { "label": "Edit", "detail": "Tune copy directly in browser." },
+        { "label": "PPTX", "detail": "Export high-resolution slides." }
+      ]
+    },
+    {
+      "type": "closing",
+      "kicker": "Open source",
+      "title": "Build decks like software.",
+      "body": "Version the source. Iterate in the browser. Ship the final presentation.",
+      "meta": ["MIT License", "Codex Skill Included"]
+    }
+  ]
+}
